@@ -1,0 +1,4 @@
+"-specs=H:/ESP32/ESP32_project/Test/project/build/bootloader/specs/picolibc.specs"
+-march=rv32imc_zicsr_zifencei
+-mtune=esp-base
+-fno-rtti
