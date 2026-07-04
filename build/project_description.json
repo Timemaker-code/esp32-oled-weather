@@ -1,7 +1,7 @@
 {
     "version":            "1.3",
     "project_name":       "template-app",
-    "project_version":    "1",
+    "project_version":    "710bf3d-dirty",
     "project_path":       "H:/ESP32/ESP32_project/Test/project",
     "idf_path":           "H:/ESP32idf/v6.0.1/esp-idf",
     "build_dir":          "H:/ESP32/ESP32_project/Test/project/build",
@@ -1760,12 +1760,12 @@
             "dir": "H:/ESP32/ESP32_project/Test/project/main",
             "type": "LIBRARY",
             "lib": "__idf_main",
-            "reqs": [],
+            "reqs": [ "nvs_flash", "esp_wifi", "esp_event", "esp_netif", "esp_http_client", "esp_driver_i2c", "esp_driver_gpio" ],
             "priv_reqs": [],
             "managed_reqs": [],
             "managed_priv_reqs": [],
             "file": "H:/ESP32/ESP32_project/Test/project/build/esp-idf/main/libmain.a",
-            "sources": [ "H:/ESP32/ESP32_project/Test/project/main/main.c" ],
+            "sources": [ "H:/ESP32/ESP32_project/Test/project/main/main.c", "H:/ESP32/ESP32_project/Test/project/main/i2c_drv.c", "H:/ESP32/ESP32_project/Test/project/main/oled_drv.c", "H:/ESP32/ESP32_project/Test/project/main/oled_gfx.c", "H:/ESP32/ESP32_project/Test/project/main/wifi_drv.c", "H:/ESP32/ESP32_project/Test/project/main/weather.c" ],
             "include_dirs": [ "." ]
         },
         "mbedtls": {
@@ -3884,7 +3884,7 @@
             "dir": "H:/ESP32/ESP32_project/Test/project/main",
             "source": "project_components",
             "lib": "__idf_main",
-            "reqs": [],
+            "reqs": [ "nvs_flash", "esp_wifi", "esp_event", "esp_netif", "esp_http_client", "esp_driver_i2c", "esp_driver_gpio" ],
             "priv_reqs": [],
             "managed_reqs": [],
             "managed_priv_reqs": [],
